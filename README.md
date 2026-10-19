@@ -1,155 +1,85 @@
-# Olá! 👋 Eu sou Daniel Pinto Rocha
+# Olá! Eu sou Daniel Rocha 👋
 
-### Desenvolvedor Backend Python em formação | Estudante de Análise e Desenvolvimento de Sistemas
+### Estudante de ADS | Desenvolvedor Backend Python em formação
 
-🇧🇷 Brasil
+Sou estudante de Análise e Desenvolvimento de Sistemas (ADS), com experiência em Suporte de TI e foco no desenvolvimento Backend com Python.
 
-Estou construindo minha trajetória em desenvolvimento backend com foco em **Python, APIs REST, bancos de dados e automação**.
+Minha trajetória em tecnologia começou com suporte técnico, resolução de problemas e auxílio no uso de sistemas institucionais. Atualmente, estou direcionando meus estudos para a construção de APIs, manipulação de dados, bancos de dados relacionais e desenvolvimento de software.
 
-Minha experiência anterior em **Suporte de TI** desenvolveu minha capacidade de diagnosticar problemas, entender necessidades de usuários e buscar soluções de forma organizada. Atualmente, estou aplicando essa experiência no desenvolvimento de software e aprofundando meus conhecimentos em backend.
+Gosto de aprender na prática, desenvolver projetos próprios e aprimorar minha capacidade de resolver problemas por meio da programação.
 
----
+## 🛠️ Tecnologias e ferramentas
 
-## 🚀 Sobre mim
+**Linguagem**
+- Python
 
-* 🎓 Estudante de **Análise e Desenvolvimento de Sistemas**
-* 🐍 Foco atual em **Backend com Python**
-* 🔌 Desenvolvimento de **APIs REST**
-* 🗄️ Estudos e projetos com **SQL e bancos de dados**
-* 🧪 Prática com **testes e validação**
-* 🐳 Aprendendo e aplicando **Docker**
-* 🔧 Experiência anterior com **Suporte de TI**
-* 📚 Evoluindo continuamente por meio de projetos práticos
+**Backend**
+- FastAPI
+- Flask
+- APIs REST
+- CRUD
+- Programação Orientada a Objetos (POO)
 
-Meu objetivo é desenvolver soluções simples, organizadas e confiáveis, enquanto avanço para minha primeira oportunidade profissional como desenvolvedor backend.
+**Dados e bancos de dados**
+- SQL
+- SQLite
+- PostgreSQL
+- JSON
 
----
+**Ferramentas**
+- Git e GitHub
+- Visual Studio Code
+- Terminal e linha de comando
 
-## 🛠️ Tecnologias
+## 🚀 Projetos em destaque
 
-### Backend
+### 1. DevDesk API
+Projeto de API para gerenciamento de chamados, com foco no desenvolvimento Backend e na organização de uma aplicação Python.
 
-`Python` `FastAPI` `Flask` `REST API`
+**Tecnologias:** Python, FastAPI e PostgreSQL.
 
-### Banco de Dados
+🔗 [Acessar repositório](https://github.com/danielpintorocha10-code/devdesk-api)
 
-`SQL` `PostgreSQL` `SQLite`
+### 2. Job Tracker API
+Projeto de API voltado ao gerenciamento de oportunidades profissionais e à prática de desenvolvimento de serviços Backend.
 
-### Ferramentas
+**Tecnologia principal:** Python e FastAPI.
 
-`Git` `GitHub` `Docker` `Linux` `VS Code`
+🔗 [Acessar repositório](https://github.com/danielpintorocha10-code/job-traker-api)
 
-### Em evolução
+### 3. Sistema de Estoque em Python
+Projeto de gerenciamento de estoque desenvolvido para praticar lógica de programação, operações CRUD, validação de dados e persistência de informações.
 
-`Testes automatizados` `SQLAlchemy` `Alembic` `Pandas` `Boas práticas de arquitetura`
+🔗 [Explorar meus repositórios](https://github.com/danielpintorocha10-code?tab=repositories)
 
----
+### Outros projetos
+Também desenvolvo projetos de gerenciamento de tarefas, sistemas de chamados, operações CRUD com Flask e automação de tarefas com Python.
 
-## 💻 Projetos em destaque
+🔗 [Ver todos os projetos no GitHub](https://github.com/danielpintorocha10-code?tab=repositories)
 
-### 🔐 Flask Auth
+## 📚 Aprendizado contínuo
 
-Aplicação desenvolvida para praticar **autenticação, controle de acesso e integração entre aplicação web e banco de dados**.
+Atualmente, direciono meus estudos para:
 
-**Tecnologias:** Python, Flask, SQLAlchemy, Docker
+- Aprofundamento em Python e boas práticas de programação.
+- Desenvolvimento e organização de APIs REST.
+- Bancos de dados relacionais e consultas SQL.
+- Testes automatizados e qualidade de código.
+- Git, GitHub e versionamento de projetos.
+- Desenvolvimento de aplicações Backend.
 
----
+## 💼 Experiência e formação
 
-### 📋 Tasks Flask CRUD
+- **Formação:** Análise e Desenvolvimento de Sistemas (ADS), em andamento.
+- **Experiência:** Suporte técnico de TI N1.
+- **Conhecimentos profissionais:** troubleshooting, suporte a sistemas, organização administrativa e auxílio no uso de tecnologias institucionais.
 
-Aplicação CRUD para gerenciamento de tarefas, desenvolvida para praticar operações HTTP, persistência de dados, organização da aplicação e testes.
+## 🎯 Objetivo profissional
 
-**Tecnologias:** Python, Flask, SQLAlchemy, SQLite
+Busco uma oportunidade de estágio em desenvolvimento de software ou de Desenvolvedor Python Júnior, com foco em Backend, para aplicar meus conhecimentos, contribuir com a equipe e continuar evoluindo profissionalmente.
 
----
+## 📫 Contato
 
-### 🤖 Automação de Cadastro de Produtos
-
-Automação desenvolvida para reduzir tarefas repetitivas de cadastro e demonstrar o uso de Python na automação de processos.
-
-**Tecnologias:** Python, PyAutoGUI
-
----
-
-### 📦 Sistema de Estoque
-
-Projeto desenvolvido para praticar lógica de programação, operações CRUD, validação de dados e persistência.
-
-**Tecnologias:** Python, JSON, CRUD
-
----
-
-### 🔗 Encurtador de URL
-
-Projeto backend desenvolvido para praticar criação de serviços web, manipulação de rotas e persistência de dados.
-
-**Tecnologias:** Python, Flask, REST API
-
----
-
-## 📈 Em evolução
-
-Atualmente estou direcionando meus estudos para projetos backend mais completos, envolvendo:
-
-```text
-Python
-   ↓
-Programação Orientada a Objetos
-   ↓
-APIs REST
-   ↓
-SQL / PostgreSQL
-   ↓
-Testes
-   ↓
-Docker
-   ↓
-Arquitetura de aplicações
-   ↓
-Integração de sistemas
-```
-
----
-
-## 💼 Experiência
-
-### Suporte de TI
-
-Experiência prática com suporte a sistemas, atendimento de usuários, diagnóstico de problemas, configuração de computadores, instalação de softwares, conectividade e organização de demandas.
-
-Essa experiência contribuiu para desenvolver habilidades importantes para desenvolvimento de software, como **resolução de problemas, análise de falhas, organização e compreensão das necessidades do usuário**.
-
----
-
-## 🎓 Formação
-
-**Análise e Desenvolvimento de Sistemas**
-
-Estudante com foco em desenvolvimento de software e backend.
-
----
-
-## 🌐 Onde me encontrar
-
-💻 **GitHub:**
-https://github.com/danielpintorocha10-code
-
-💼 **LinkedIn:**
-https://www.linkedin.com/in/daniel-pinto-rocha-dev/
-
-📧 **E-mail:**
-danielpintorocha10@gmail.com
-
----
-
-## 🎯 Objetivo
-
-Busco oportunidades de **estágio ou posição inicial em Desenvolvimento Backend/Python**, onde possa aplicar meus conhecimentos, aprender com profissionais experientes e contribuir para a construção de soluções de software.
-
----
-
-> **Do suporte à programação: entender o problema é o primeiro passo para construir uma boa solução.**
-
----
-
-⭐ Se algum projeto foi útil para você, fique à vontade para deixar uma estrela ou entrar em contato.
+- **LinkedIn:** [Daniel Pinto Rocha](https://www.linkedin.com/in/daniel-pinto-rocha-dev)
+- **GitHub:** [danielpintorocha10-code](https://github.com/danielpintorocha10-code)
+- **E-mail:** danielpintorocha10@gmail.com
