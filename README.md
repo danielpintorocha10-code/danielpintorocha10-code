@@ -1,85 +1,31 @@
-# Olá! Eu sou Daniel Rocha 👋
+# Olá! Eu sou Daniel Pinto Rocha
 
-### Estudante de ADS | Desenvolvedor Backend Python em formação
+### Estudante de Análise e Desenvolvimento de Sistemas | Python | Backend | Suporte de TI
 
-Sou estudante de Análise e Desenvolvimento de Sistemas (ADS), com experiência em Suporte de TI e foco no desenvolvimento Backend com Python.
+Sou estudante de Análise e Desenvolvimento de Sistemas na FSG Centro e tenho experiência prática em suporte de TI, além de desenvolver projetos para aplicar e aprimorar meus conhecimentos em programação.
 
-Minha trajetória em tecnologia começou com suporte técnico, resolução de problemas e auxílio no uso de sistemas institucionais. Atualmente, estou direcionando meus estudos para a construção de APIs, manipulação de dados, bancos de dados relacionais e desenvolvimento de software.
+Tenho interesse em desenvolvimento backend, desenvolvimento web, APIs REST, bancos de dados e automação.
 
-Gosto de aprender na prática, desenvolver projetos próprios e aprimorar minha capacidade de resolver problemas por meio da programação.
+### Tecnologias e conhecimentos
 
-## 🛠️ Tecnologias e ferramentas
-
-**Linguagem**
 - Python
-
-**Backend**
-- FastAPI
 - Flask
-- APIs REST
-- CRUD
-- Programação Orientada a Objetos (POO)
-
-**Dados e bancos de dados**
+- FastAPI
 - SQL
-- SQLite
 - PostgreSQL
-- JSON
-
-**Ferramentas**
+- HTML, CSS e JavaScript
 - Git e GitHub
-- Visual Studio Code
-- Terminal e linha de comando
+- Docker
+- Linux
 
-## 🚀 Projetos em destaque
+### Projetos
 
-### 1. DevDesk API
-Projeto de API para gerenciamento de chamados, com foco no desenvolvimento Backend e na organização de uma aplicação Python.
+Confira meus repositórios para conhecer projetos desenvolvidos durante meus estudos e experiências práticas.
 
-**Tecnologias:** Python, FastAPI e PostgreSQL.
+### Objetivo profissional
 
-🔗 [Acessar repositório](https://github.com/danielpintorocha10-code/devdesk-api)
+Busco oportunidades na área de tecnologia para desenvolver minhas habilidades, adquirir experiência e contribuir com soluções eficientes.
 
-### 2. Job Tracker API
-Projeto de API voltado ao gerenciamento de oportunidades profissionais e à prática de desenvolvimento de serviços Backend.
+### Contato
 
-**Tecnologia principal:** Python e FastAPI.
-
-🔗 [Acessar repositório](https://github.com/danielpintorocha10-code/job-traker-api)
-
-### 3. Sistema de Estoque em Python
-Projeto de gerenciamento de estoque desenvolvido para praticar lógica de programação, operações CRUD, validação de dados e persistência de informações.
-
-🔗 [Explorar meus repositórios](https://github.com/danielpintorocha10-code?tab=repositories)
-
-### Outros projetos
-Também desenvolvo projetos de gerenciamento de tarefas, sistemas de chamados, operações CRUD com Flask e automação de tarefas com Python.
-
-🔗 [Ver todos os projetos no GitHub](https://github.com/danielpintorocha10-code?tab=repositories)
-
-## 📚 Aprendizado contínuo
-
-Atualmente, direciono meus estudos para:
-
-- Aprofundamento em Python e boas práticas de programação.
-- Desenvolvimento e organização de APIs REST.
-- Bancos de dados relacionais e consultas SQL.
-- Testes automatizados e qualidade de código.
-- Git, GitHub e versionamento de projetos.
-- Desenvolvimento de aplicações Backend.
-
-## 💼 Experiência e formação
-
-- **Formação:** Análise e Desenvolvimento de Sistemas (ADS), em andamento.
-- **Experiência:** Suporte técnico de TI N1.
-- **Conhecimentos profissionais:** troubleshooting, suporte a sistemas, organização administrativa e auxílio no uso de tecnologias institucionais.
-
-## 🎯 Objetivo profissional
-
-Busco uma oportunidade de estágio em desenvolvimento de software ou de Desenvolvedor Python Júnior, com foco em Backend, para aplicar meus conhecimentos, contribuir com a equipe e continuar evoluindo profissionalmente.
-
-## 📫 Contato
-
-- **LinkedIn:** [Daniel Pinto Rocha](https://www.linkedin.com/in/daniel-pinto-rocha-dev)
-- **GitHub:** [danielpintorocha10-code](https://github.com/danielpintorocha10-code)
-- **E-mail:** danielpintorocha10@gmail.com
+- GitHub: https://github.com/danielpintorocha10-code
